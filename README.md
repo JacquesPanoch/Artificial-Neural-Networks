@@ -11,7 +11,6 @@ This repository contains the practical projects developed for the Artificial Neu
     *   **Baseline Model (Vanilla):** Basic MLP architecture trained with standard Stochastic Gradient Descent (SGD), without optimizations like Adam, momentum, or regularizations.
     *   **Ablation Studies:** Evaluation of the baseline model incorporating L1, L2, dropout, and momentum components without altering the core network architecture.
 *   **Evaluation Metrics:** Mean Absolute Error (MAE), Mean Squared Error (MSE), Root Mean Squared Error (RMSE), and R-squared (R2).
-*   **Status:** Completed.
 
 ## 🛠️ Technologies & Tools
 *   **Language:** Python
