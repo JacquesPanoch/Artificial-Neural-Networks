@@ -29,6 +29,14 @@ This repository contains the practical projects developed for the Artificial Neu
     *   **Latent Space Analysis:** Visualization of the 2D latent space, PCA projection of the 8D latent space, and k-NN (k=15) on the encoder means to measure class separation.
 *   **Evaluation Metrics:** Loss per image (BCE reconstruction + KL divergence) and k-NN accuracy.
 
+### Project 4: Recurrent Neural Network (LSTM)
+*   **Description:** Time series forecasting of air temperature 24 hours ahead using the Jena Climate dataset (report in Portuguese).
+*   **Methodology:** Hourly data with a chronological split by full years: 2009–2014 for training, 2015 for validation, and 2016 for testing. The test set was used only once, with the final configuration frozen.
+*   **Implementation Details:**
+    *   **Model:** Many-to-one LSTM that reads a window of past hours (19 features per hour) and predicts a single temperature value.
+    *   **Hyperparameter Search:** One factor at a time on the validation set (learning rate, weight decay, dropout, hidden size, layers, window size, and batch size), compared against persistence and 24-hour moving average baselines.
+*   **Evaluation Metrics:** Mean Absolute Error (MAE), Mean Squared Error (MSE), Root Mean Squared Error (RMSE), and R-squared (R2).
+
 ## 🛠️ Technologies & Tools
 *   **Language:** Python
 *   **Frameworks & Libraries:** PyTorch, NumPy, scikit-learn
@@ -52,6 +60,13 @@ This repository contains the practical projects developed for the Artificial Neu
 │   ├── resultados/
 │   ├── Relatório_Projeto_3_RN.pdf
 │   ├── projeto3_vae.py
+│   └── requirements.txt
+├── Project 4 - LSTM/
+│   ├── checkpoints/
+│   ├── figures/
+│   ├── results/
+│   ├── Relatório_Projeto_4_RNA.pdf
+│   ├── projeto4_lstm.py
 │   └── requirements.txt
 └── README.md
 ```
