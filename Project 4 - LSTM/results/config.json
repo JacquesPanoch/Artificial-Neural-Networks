@@ -1,0 +1,19 @@
+{
+  "seed": 42,
+  "data_url": "https://storage.googleapis.com/tensorflow/tf-keras-datasets/jena_climate_2009_2016.csv.zip",
+  "data_file": "/content/drive/MyDrive/RNA_Projeto4/data/jena_climate_2009_2016.csv.zip",
+  "target": "T (degC)",
+  "k": 24,
+  "train_years": [
+    2009,
+    2014
+  ],
+  "val_years": [
+    2015,
+    2015
+  ],
+  "test_years": [
+    2016,
+    2016
+  ]
+}
