@@ -1,0 +1,68 @@
+{
+ "evaluated_at": "2026-11-29 16:19",
+ "results": {
+  "e1_T3_lenet_larga_s42": {
+   "model": "T3_lenet_larga",
+   "seed": 42,
+   "params": 255230,
+   "val_acc": 0.9921666666666666,
+   "test_acc": 0.9699
+  },
+  "fin_T3_lenet_larga_s43": {
+   "model": "T3_lenet_larga",
+   "seed": 43,
+   "params": 255230,
+   "val_acc": 0.9911666666666666,
+   "test_acc": 0.9673
+  },
+  "fin_T3_lenet_larga_s44": {
+   "model": "T3_lenet_larga",
+   "seed": 44,
+   "params": 255230,
+   "val_acc": 0.991,
+   "test_acc": 0.9637
+  },
+  "e1_T6_resnet_s42": {
+   "model": "T6_resnet",
+   "seed": 42,
+   "params": 455006,
+   "val_acc": 0.9933333333333333,
+   "test_acc": 0.9743
+  },
+  "fin_T6_resnet_s43": {
+   "model": "T6_resnet",
+   "seed": 43,
+   "params": 455006,
+   "val_acc": 0.994,
+   "test_acc": 0.9705
+  },
+  "fin_T6_resnet_s44": {
+   "model": "T6_resnet",
+   "seed": 44,
+   "params": 455006,
+   "val_acc": 0.9933333333333333,
+   "test_acc": 0.9751
+  },
+  "mlp_MLP_1024_512_s42": {
+   "model": "MLP_1024_512",
+   "seed": 42,
+   "params": 1333770,
+   "val_acc": 0.9733333333333334,
+   "test_acc": 0.927
+  },
+  "fin_MLP_1024_512_s43": {
+   "model": "MLP_1024_512",
+   "seed": 43,
+   "params": 1333770,
+   "val_acc": 0.9725,
+   "test_acc": 0.9196
+  },
+  "fin_MLP_1024_512_s44": {
+   "model": "MLP_1024_512",
+   "seed": 44,
+   "params": 1333770,
+   "val_acc": 0.972,
+   "test_acc": 0.9199
+  }
+ }
+}
