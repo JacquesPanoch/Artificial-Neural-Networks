@@ -5,7 +5,7 @@ This repository contains the practical projects developed for the Artificial Neu
 ## → Implemented Projects
 
 ### Project 1: Multi-Layer Perceptron (MLP)
-*   **Description:** Supervised learning approach applied to a regression task.
+*   **Description:** Supervised learning approach applied to a regression task (report in Portuguese).
 *   **Methodology:** Experimental model training using a strict empirical data split of 10% for training, 10% for validation, and 80% for testing.
 *   **Implementation Details:**
     *   **Baseline Model (Vanilla):** Basic MLP architecture trained with standard Stochastic Gradient Descent (SGD), without optimizations like Adam, momentum, or regularizations.
@@ -37,6 +37,14 @@ This repository contains the practical projects developed for the Artificial Neu
     *   **Hyperparameter Search:** One factor at a time on the validation set (learning rate, weight decay, dropout, hidden size, layers, window size, and batch size), compared against persistence and 24-hour moving average baselines.
 *   **Evaluation Metrics:** Mean Absolute Error (MAE), Mean Squared Error (MSE), Root Mean Squared Error (RMSE), and R-squared (R2).
 
+### Project 5: Convolutional Neural Network (CNN)
+*   **Description:** Classification of handwritten Japanese characters (hiragana) using the KMNIST dataset (report in Portuguese).
+*   **Methodology:** The official training set was split into 54,000 images for training and 6,000 for validation (stratified by class), and the official 10,000-image test set was used only for the final evaluation.
+*   **Implementation Details:**
+    *   **Topology Comparison:** Six CNN topologies, from a minimal CNN to LeNet, Mini-VGG (with and without BatchNorm), and Mini-ResNet. The top two were tuned for learning rate and batch size and trained with three seeds.
+    *   **CNN vs. MLP:** Comparison against the best of four MLP configurations in accuracy and number of parameters.
+*   **Evaluation Metrics:** Accuracy, confusion matrices, and number of trainable parameters.
+
 ## 🛠️ Technologies & Tools
 *   **Language:** Python
 *   **Frameworks & Libraries:** PyTorch, NumPy, scikit-learn
@@ -67,6 +75,13 @@ This repository contains the practical projects developed for the Artificial Neu
 │   ├── results/
 │   ├── Relatório_Projeto_4_RNA.pdf
 │   ├── projeto4_lstm.py
+│   └── requirements.txt
+├── Project 5 - CNN/
+│   ├── checkpoints/
+│   ├── figures/
+│   ├── results/
+│   ├── Relatório_Projeto_5_RNA.pdf
+│   ├── projeto5_cnn.py
 │   └── requirements.txt
 └── README.md
 ```
